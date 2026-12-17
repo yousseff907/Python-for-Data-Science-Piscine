@@ -27,5 +27,7 @@ def ft_load(path: str) -> np.ndarray:
         print(f"Error: permission denied: {path}")
     except UnidentifiedImageError as e:
         print(f"Error: {e}")
+    except Image.DecompressionBombError:
+        print(f"Error: {path} is too large to load safely")
     except OSError as e:
         print(f"Error: cannot read image {path}: {e}")
