@@ -17,6 +17,7 @@ def ft_invert(array) -> np.ndarray:
     plt.show()
     return new_array
 
+
 def ft_red(array: np.ndarray) -> np.ndarray:
     """Keep only the red channel of the image (operators: =, *).
 
@@ -56,6 +57,7 @@ def ft_blue(array: np.ndarray) -> np.ndarray:
     plt.show()
     return new_array
 
+
 def ft_grey(array) -> np.ndarray:
     """Turn the image grey (operators: =).
 
@@ -69,6 +71,7 @@ def ft_grey(array) -> np.ndarray:
     plt.imshow(new_array)
     plt.show()
     return new_array
+
 
 def main():
     """Load landscape.jpg, print it, apply the five filters and print
