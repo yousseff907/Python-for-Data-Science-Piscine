@@ -13,14 +13,14 @@ def zoom(array: np.ndarray, row: int, col: int, size: int) -> np.ndarray:
     does not fit in it.
     """
     try:
+        if not isinstance(array, np.ndarray):
+            raise AssertionError("zoom needs an image array, got "
+                                 f"{type(array).__name__}")
         if type(row) is not int or type(col) is not int \
                 or type(size) is not int:
             raise TypeError("row, col and size must be int")
         if size <= 0:
             raise AssertionError("size must be a positive value")
-        if not isinstance(array, np.ndarray):
-            raise AssertionError("zoom needs an image array, got "
-                                 f"{type(array).__name__}")
         if array.ndim != 3:
             raise AssertionError("zoom needs an RGB image "
                                  "(height, width, 3)")
