@@ -7,7 +7,7 @@ ft_list[1] = "World"
 ft_tuple = ("Hello", "Lebanon")
 ft_set.discard("tutu!")
 ft_set.add("Beirut")
-ft_dict["Hello"] = "42 Beirut"
+ft_dict["Hello"] = "42Beirut"
 
 print(ft_list)
 print(ft_tuple)

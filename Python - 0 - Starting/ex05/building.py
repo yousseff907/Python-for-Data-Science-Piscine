@@ -36,14 +36,13 @@ def validate_argument(arguments: list) -> str:
     """Return the text to count from the command-line arguments.
 
     Raises AssertionError if more than one argument is given.
-    Prompts the user if no argument is given.
+    Prompts the user if no argument or an empty one is given.
     """
     if len(arguments) > 2:
         raise AssertionError("more than one argument is provided")
-    if len(arguments) == 2:
+    if len(arguments) == 2 and arguments[1]:
         return arguments[1]
-    if len(arguments) < 2:
-        return input_string()
+    return input_string()
 
 
 def main():
