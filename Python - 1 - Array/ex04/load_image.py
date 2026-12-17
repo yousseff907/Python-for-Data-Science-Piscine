@@ -2,7 +2,7 @@ from PIL import Image, UnidentifiedImageError
 import numpy as np
 
 
-def ft_load(path: str, modular: bool) -> np.ndarray:
+def ft_load(path: str, modular: bool = False) -> np.ndarray:
     """Load the image at path in grey, cut a square out of it, print
     its shape and return it as a numpy array.
 
