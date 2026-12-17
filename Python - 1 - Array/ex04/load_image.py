@@ -11,7 +11,7 @@ def ft_load(path: str, modular: bool) -> np.ndarray:
     cannot be loaded.
     """
     try:
-        if type(modular) != bool:
+        if type(modular) is not bool:
             raise AssertionError("Modular must be a boolean")
         if not isinstance(path, str):
             raise AssertionError("path must be a string")
