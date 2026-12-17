@@ -3,12 +3,15 @@ import numpy as np
 
 
 def ft_load(path: str, modular: bool) -> np.ndarray:
-    """Load the image at path in grey, cut the biggest square out of
-    its top-left corner, print its shape and return it as a numpy
-    array of shape (side, side).
+    """Load the image at path in grey, cut a square out of it, print
+    its shape and return it as a numpy array.
 
-    Prints an error message and returns None if the image
-    cannot be loaded.
+    If modular is True, the square is the biggest one that fits in the
+    top-left corner. If False, it is the 400 x 400 square starting at
+    row 100, column 450 (the animal's face).
+
+    Prints an error message and returns None if modular is not a bool
+    or the image cannot be loaded.
     """
     try:
         if type(modular) is not bool:
