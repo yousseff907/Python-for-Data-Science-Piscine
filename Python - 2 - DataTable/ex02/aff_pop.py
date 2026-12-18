@@ -35,7 +35,7 @@ def draw_population(path: str, first_country: str,
         plt.plot(first.index.astype(int), first,
                  label=first_country)
         plt.plot(second.index.astype(int), second,
-                 label=second_country)
+                 label=second_country, color="green")
         plt.title("Population Projections")
         plt.xlabel("Year")
         plt.ylabel("Population")
@@ -48,7 +48,10 @@ def draw_population(path: str, first_country: str,
 
 def main():
     """Plot the population of Lebanon against France."""
-    draw_population("population_total.csv", "Lebanon", "France")
+    try:
+        draw_population("population_total.csv", "Lebanon", "France")
+    except KeyboardInterrupt:
+        print("Interrupted")
 
 
 if __name__ == "__main__":
