@@ -13,8 +13,8 @@ def draw_life_expectancy(path: str, country: str) -> None:
         df = load(path)
         if df is None:
             return
-        country_name = df.set_index("country").loc[country]
-        plt.plot(country_name.index.astype(int), country_name.values)
+        country_data = df.set_index("country").loc[country]
+        plt.plot(country_data.index.astype(int), country_data.values)
         plt.title(f"{country} Life expectancy Projections")
         plt.xlabel("Year")
         plt.ylabel("Life expectancy")
