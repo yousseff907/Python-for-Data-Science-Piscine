@@ -26,7 +26,10 @@ def draw_life_expectancy(path: str, country: str) -> None:
 
 def main():
     """Plot the life expectancy of Lebanon from the Gapminder dataset."""
-    draw_life_expectancy("life_expectancy_years.csv", "Lebanon")
+    try:
+        draw_life_expectancy("life_expectancy_years.csv", "Lebanon")
+    except KeyboardInterrupt:
+        print("Interrupted")
 
 
 if __name__ == "__main__":
