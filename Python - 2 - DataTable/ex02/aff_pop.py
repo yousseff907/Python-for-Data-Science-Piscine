@@ -39,7 +39,7 @@ def draw_population(path: str, first_country: str,
         plt.title("Population Projections")
         plt.xlabel("Year")
         plt.ylabel("Population")
-        plt.legend(loc="lower right")
+        plt.legend(loc="upper left")
         plt.gca().yaxis.set_major_formatter(FuncFormatter(format_millions))
         plt.show()
     except Exception as e:

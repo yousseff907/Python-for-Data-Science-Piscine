@@ -53,11 +53,14 @@ def draw_projection(income_path: str, life_path: str, year: str) -> None:
 
 def main():
     """Plot life expectancy against income per person for 1900."""
-    draw_projection(
-        "income_per_person_gdppercapita_ppp_inflation_adjusted.csv",
-        "life_expectancy_years.csv",
-        "1900",
-    )
+    try:
+        draw_projection(
+            "income_per_person_gdppercapita_ppp_inflation_adjusted.csv",
+            "life_expectancy_years.csv",
+            "1900",
+        )
+    except KeyboardInterrupt:
+        print("Interrupted")
 
 
 if __name__ == "__main__":
